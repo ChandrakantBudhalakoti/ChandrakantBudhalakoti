@@ -38,7 +38,7 @@
 ```java
 public class ChandraKant {
     String role       = "Java Full Stack Developer";
-    String location   = "Haldwani, Uttarakhand, India";
+    String location   = "Noida, Uttar Pradesh, India";
     String[] backend  = {"Java", "Spring Boot", "Node.js", "Express", "REST APIs"};
     String[] frontend = {"React 19", "Next.js", "Vue 3", "Nuxt.js", "TypeScript"};
     String[] database = {"MySQL", "MongoDB"};
