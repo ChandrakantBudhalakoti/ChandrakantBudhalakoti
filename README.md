@@ -27,7 +27,7 @@
 <img align="right" src="https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif" width="380" alt="Coding"/>
 
 - 💼 **Java Full Stack Developer** with **2.5+ years** shipping production web apps
-- 🏢 Frontend Engineer at **Trigital Technologies**, building **CiteMentor AI**
+- 🏢 Team Lead at **Trigital Technologies**, building **CiteMentor AI**
 - ☕ Advanced **Core Java**, growing with **Spring Boot** for backend services
 - ⚡ Cut bundle size by **35%** and boosted Lighthouse from **61 → 92**
 - 💬 Ask me about **Java, Spring Boot, React, Next.js, Vue/Nuxt**
